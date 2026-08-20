@@ -12,6 +12,7 @@ dependencies.lock
 .idea/
 *.swp
 
+.clangd
 # python
 __pycache__/
 *.pyc

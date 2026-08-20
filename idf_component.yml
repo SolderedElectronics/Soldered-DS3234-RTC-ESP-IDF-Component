@@ -1,4 +1,4 @@
 version: "0.0.3"
-description: "A simple example component"
-url: "https://github.com/SolderedElectronics/soldered-esp-idf-component-template"
+description: "Soldered DS3234 RTC Breakout component"
+url: "https://github.com/SolderedElectronics/Soldered-DS3234-RTC-ESP-IDF-Component"
 license: "GPL-3.0"

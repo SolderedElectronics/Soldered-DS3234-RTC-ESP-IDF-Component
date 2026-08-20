@@ -1,40 +1,25 @@
-# Soldered NAZIV PROIZVODA Component
+# Soldered DS3234 RTC Breakout Component
 
-| ![Product name](https://upload.wikimedia.org/wikipedia/commons/8/8f/Example_image.svg) |
-| :------------------------------------------------------------------------------------: |
-|                      [NAZIV PROIZVODA](https://www.solde.red/SKU)                      |
+| ![DS3234 RTC Breakout](https://cms.soldered.com/products/333358/media/333358_featured-photo_122004.jpg) |
+| :--------------------------------------------------------------------------------------------------: |
+|                          [DS3234 RTC Breakout](https://solde.red/333358)                          |
 
-OPIS PROIZVODA + LINK NA [Qwiic ecosystem](https://soldered.com/collections/qwiic-ecosystem).
-
-### Using the template
-
-Before publishing a new component make sure to replace:
-
-- `NAZIV PROIZVODA`, `OPIS PROIZVODA`, product image, SKU link, and the "Original source" line in this README
-- `version`, `description`, `url` in `idf_component.yml`
-- `components:` name and `namespace:` in `.github/workflows/upload_component.yml`
-- filenames in `src/` and `include/` plus matching `SRCS` and `INCLUDE_DIRS` in `CMakeLists.txt` and `#include` in the `.c` file
-- dependency key in `examples/.../idf_component.yml` (path stays `../../..`)
-- `@file`, `@brief`, `@param`, `@return` Doxygen comments in `include/*.h`, `src/*.c`, and `examples/basic/main/main.c` to describe the real API
-
-Also make sure to add examples.
-
-Run `./format.sh` before committing to auto-format `src/`, `include/`, and the example against the project's astyle rules (`.astyle-rules.yml`). CI runs the same check on every push/PR via `.github/workflows/format-check.yml` and fails on unformatted code.
-
-**Remove this section of README after everything is done!**
-
-For uploading to Registry you need to register a trusted publisher under a component. To make the release to the registry you must bump `version` in `idf_component.yml` to `X.Y.Z`, push that commit, and confirm Format Check + Build Examples both pass on it (Actions tab) before tagging. Only once both are green: `git tag vX.Y.Z && git push origin vX.Y.Z`.
+The DS3234 RTC Breakout offers precise timekeeping with a temperature-compensated oscillator and battery backup for reliability in projects.
 
 ### Repository Contents
 
 - **/src** - source files (.c)
 - **/include** - header files (.h)
 - **/examples** - examples for using the library
+  - **basic** - set/get the current time
+  - **alarm** - configure and poll both alarm 1 and alarm 2
+  - **retrigger** - repeatedly re-arm alarm 1 after each fire
+  - **misc** - temperature, aging offset, SQW output rate and 32kHz output
 - **_other_** - idf_component.yml manifest file for ESP Component Registry
 
 ### Hardware design
 
-You can find hardware design for this board in _NAZIV PROIZVODA_ hardware repository.
+Hardware design, BOM, gerbers, and 3D files for these boards are in their respective hardware repositories.
 
 ### Documentation
 
@@ -49,10 +34,6 @@ At Soldered, we design and manufacture a wide selection of electronic products t
 - [Web Store](https://www.soldered.com/shop)
 - [Tutorials & Projects](https://soldered.com/learn)
 - [Documentation](https://docs.soldered.com)
-
-### Original source
-
-This library is possible thanks to original [arduino-mcp23017](https://github.com/blemasle/arduino-mcp23017) library. Thank you, blemasle.
 
 ### Open-source license
 

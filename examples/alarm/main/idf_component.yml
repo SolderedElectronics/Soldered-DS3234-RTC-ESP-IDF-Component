@@ -1,0 +1,3 @@
+dependencies:
+  Soldered-DS3234-RTC-ESP-IDF-Component:
+    path: "../../.."
